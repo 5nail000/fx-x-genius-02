@@ -1,0 +1,19 @@
+# Core dependencies python==3.11.4
+# numpy - важно ставить раньше чем pandas, иначе будет ошибка
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.11.4
+scikit-learn==1.3.2
+xgboost==3.1.2
+
+pyarrow==14.0.2
+fastparquet
+
+ta
+pandas-ta
+pyyaml
+tqdm
+colorlog
+imblearn
+matplotlib
+shap

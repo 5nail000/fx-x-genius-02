@@ -1,0 +1,26 @@
+# Базовый конфигурационный файл
+# Общие параметры для всех экспериментов
+
+# Параметры MT5
+mt5:
+  terminal_path: "C:/Program Files/Alpari MT5/terminal64.exe"
+  timeout: 60000  # Таймаут в миллисекундах
+
+# Параметры логирования
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_to_file: true
+  log_to_console: true
+
+# Общие параметры кэширования
+cache:
+  enabled: true
+  cache_dir: "cache"
+  compression: "snappy"  # snappy, gzip, brotli
+
+# Параметры данных по умолчанию
+data_defaults:
+  symbol: "EURUSD"
+  timeframe: "M1"
+  data_days: 330
+
